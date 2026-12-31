@@ -1,0 +1,1 @@
+function e(e,t){let n=n=>Number(e[`${n}_${t===`USD`?`usd`:`try`}`])||0;return n(`realized`)+n(`income`)-n(`div_adj`)}export{e as t};

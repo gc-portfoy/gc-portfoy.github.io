@@ -1,0 +1,1 @@
+import{O as e,j as t}from"./index-jIVAAUG3.js";var n=t(e(),1);function r(e=`(max-width: 760px)`){let[t,r]=n.useState(()=>typeof window<`u`&&window.matchMedia(e).matches);return n.useEffect(()=>{let t=window.matchMedia(e),n=()=>r(t.matches);return t.addEventListener(`change`,n),r(t.matches),()=>t.removeEventListener(`change`,n)},[e]),t}export{r as t};

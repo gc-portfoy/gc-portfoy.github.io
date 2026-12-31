@@ -1,0 +1,2 @@
+var e=(e,t=6)=>e==null||e===``||isNaN(Number(e))?``:String(+Number(e).toFixed(t)).replace(`.`,`,`);function t(e,t,n){let r=e=>(e=e==null?``:String(e),/[";\n]/.test(e)?`"`+e.replace(/"/g,`""`)+`"`:e),i=`﻿`+[t,...n].map(e=>e.map(r).join(`;`)).join(`\r
+`),a=new Blob([i],{type:`text/csv;charset=utf-8`}),o=document.createElement(`a`);o.href=URL.createObjectURL(a),o.download=e,o.click(),URL.revokeObjectURL(o.href)}var n=(e=new Date)=>e.toLocaleDateString(`en-CA`);export{e as n,n as r,t};

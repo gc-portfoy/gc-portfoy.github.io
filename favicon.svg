@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#334155"/>
+      <stop offset="1" stop-color="#1e293b"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="url(#bg)"/>
+  <text x="32" y="25" text-anchor="middle" dominant-baseline="central"
+        font-family="'Avenir Next', Inter, -apple-system, 'Segoe UI', sans-serif"
+        font-size="23" font-weight="800" letter-spacing="-1.2" fill="#ffffff">GC</text>
+  <path d="M15 50 L26 45 L36 47 L50 36 L50 53 L15 53 Z" fill="#f59e0b" fill-opacity=".22"/>
+  <path d="M15 50 L26 45 L36 47 L50 36" fill="none" stroke="#f59e0b" stroke-width="2.6"
+        stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="50" cy="36" r="2.8" fill="#f59e0b"/>
+</svg>
